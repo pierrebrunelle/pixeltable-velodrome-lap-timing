@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use or adapt this example app, please cite it using these metadata."
+type: software
+title: "track cycling velodrome timing dashboard built with Pixeltable"
+abstract: "Velodrome lap-timing dashboard: microsecond transponder crossings become lap times, speeds, leaderboards and photo finishes, as group_by reports in a static HTML page."
+authors:
+  - given-names: "Pierre"
+    family-names: "Brunelle"
+repository-code: "https://github.com/pierrebrunelle/pixeltable-velodrome-lap-timing"
+url: "https://pierrebrunelle.github.io/awesome-pixeltable-apps/"
+license: Apache-2.0
+version: "0.1.0"
+date-released: 2026-12-07
+keywords:
+  - "pixeltable"
+  - "pixeltable-example"
+  - "python"
+  - "analytics"
+  - "sports-timing"
+  - "cycling"
+  - "leaderboard"
+  - "multimodal"
+  - "ai"
+  - "data-infrastructure"
